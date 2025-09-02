@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>가천대 공지사항 검색</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 가천대 공지사항 검색</h1>
+
+    <form id="searchForm">
+      <input type="text" id="keyword" placeholder="예: 장학, 수강, 도서관 등" required />
+      <button type="submit">검색</button>
+    </form>
+
+    <section>
+      <h2>📌 키워드 포함 공지사항</h2>
+      <ul id="matchedList"></ul>
+      <div id="pagination" class="pagination"></div>
+    </section>
+
+    <section>
+      <h2>🤝 유사 공지사항 추천</h2>
+      <ul id="similarList"></ul>
+    </section>
+
+    <section>
+      <h2>🕘 최근 검색어</h2>
+      <ul id="searchHistory"></ul>
+    </section>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
